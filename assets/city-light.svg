@@ -16,7 +16,7 @@
   <rect x=".5" y=".5" width="879" height="370" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
   <g class="rise">
     <text x="32" y="45" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">The past year, as a city</text>
-    <text x="32" y="66" font-size="12" fill="#8E8E93">One building per day, taller on busier days. From the GitHub API, updated 1 Dec 2026</text>
+    <text x="32" y="66" font-size="12" fill="#8E8E93">One building per day, taller on busier days. From the GitHub API, updated 2 Dec 2026</text>
   </g>
   <g class="rise">
     <text x="736" y="44" text-anchor="end" font-size="11" fill="#8E8E93">Less</text>
@@ -1843,6 +1843,11 @@
       <polygon points="736.9,240.2 746.9,241.3 746.9,239.8 736.9,238.7" fill="#969699"/>
       <polygon points="752.5,236.9 746.9,241.3 746.9,239.8 752.5,235.4" fill="#c2c2c6"/>
       <polygon points="742.5,234.4 752.5,235.4 746.9,239.8 736.9,238.7" fill="#F2F2F7"/>
+    </g>
+    <g class="grow" style="animation-delay:752ms">
+      <polygon points="756.4,236.1 766.4,237.2 766.4,235.7 756.4,234.6" fill="#969699"/>
+      <polygon points="772.0,232.8 766.4,237.2 766.4,235.7 772.0,231.3" fill="#c2c2c6"/>
+      <polygon points="762.0,230.3 772.0,231.3 766.4,235.7 756.4,234.6" fill="#F2F2F7"/>
     </g>
     <g class="grow" style="animation-delay:748ms">
       <polygon points="710.4,249.7 720.4,250.8 720.4,249.3 710.4,248.2" fill="#969699"/>
