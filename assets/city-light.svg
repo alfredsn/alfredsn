@@ -16,7 +16,7 @@
   <rect x=".5" y=".5" width="879" height="370" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
   <g class="rise">
     <text x="32" y="45" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#1D1D1F">The past year, as a city</text>
-    <text x="32" y="66" font-size="12" fill="#8E8E93">One building per day, taller on busier days. From the GitHub API, updated 10 Dec 2026</text>
+    <text x="32" y="66" font-size="12" fill="#8E8E93">One building per day, taller on busier days. From the GitHub API, updated 11 Dec 2026</text>
   </g>
   <g class="rise">
     <text x="736" y="44" text-anchor="end" font-size="11" fill="#8E8E93">Less</text>
@@ -1868,6 +1868,11 @@
       <polygon points="722.9,251.0 732.9,252.1 732.9,250.6 722.9,249.5" fill="#969699"/>
       <polygon points="738.5,247.7 732.9,252.1 732.9,250.6 738.5,246.2" fill="#c2c2c6"/>
       <polygon points="728.5,245.2 738.5,246.2 732.9,250.6 722.9,249.5" fill="#F2F2F7"/>
+    </g>
+    <g class="grow" style="animation-delay:768ms">
+      <polygon points="742.4,246.9 752.4,248.0 752.4,246.5 742.4,245.4" fill="#969699"/>
+      <polygon points="758.0,243.6 752.4,248.0 752.4,246.5 758.0,242.1" fill="#c2c2c6"/>
+      <polygon points="748.0,241.1 758.0,242.1 752.4,246.5 742.4,245.4" fill="#F2F2F7"/>
     </g>
   </g>
   <g class="rise" style="animation-delay:900ms"><text x="81.2" y="200.0" font-size="11" fill="#8E8E93">Dec</text><text x="131.2" y="205.2" font-size="11" fill="#8E8E93">Jan</text><text x="181.2" y="210.4" font-size="11" fill="#8E8E93">Feb</text><text x="231.2" y="215.6" font-size="11" fill="#8E8E93">Mar</text><text x="293.7" y="222.1" font-size="11" fill="#8E8E93">Apr</text><text x="343.7" y="227.3" font-size="11" fill="#8E8E93">May</text><text x="406.2" y="233.8" font-size="11" fill="#8E8E93">Jun</text><text x="456.2" y="239.0" font-size="11" fill="#8E8E93">Jul</text><text x="506.2" y="244.2" font-size="11" fill="#8E8E93">Aug</text><text x="568.7" y="250.7" font-size="11" fill="#8E8E93">Sep</text><text x="618.7" y="255.9" font-size="11" fill="#8E8E93">Oct</text><text x="668.7" y="261.1" font-size="11" fill="#8E8E93">Nov</text></g>
